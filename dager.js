@@ -9,7 +9,7 @@
 
 window.DAGER = [
   { bilde: "bilder/01.jpg", tekst: "Omsorgsfull", hint: "Takk for at du er omsorgsfull, du plastrer knær og trøster tårer. Godteriet ligger der du alltid finner noe som hjelper.", melding: "" }, // 1. desember
-  { bilde: "bilder/02.jpg", tekst: "Trygg havn", hint: "", melding: "" }, // 2.
+  { bilde: "bilder/02.jpg", tekst: "Trygg havn", hint: "Takk for at du er den tryggeste plassen de vet om. Godteriet har krøpet inn der det er like varmt og mykt som fanget ditt.", melding: "" }, // 2.
   { bilde: "bilder/03.jpg", tekst: "Heiagjeng", hint: "Takk for at du alltid heier, på hver konsert og i hvert 17. mai-tog. Godteriet venter der bunaden henger og gleder seg til mai.", melding: "" }, // 3.
   { bilde: "bilder/04.jpg", tekst: "Eventyrlyst", hint: "Takk for at du tar dem med ut og lar dem finne skatter i skogen. Dagens skatt ligger klar til neste tur.", melding: "" }, // 4.
   { bilde: "bilder/05.jpg", tekst: "Hjertet i familien", hint: "Takk for at du samler oss alle sammen. Godteriet gjemmer seg bak et av de små ansiktene på veggen.", melding: "" }, // 5.
