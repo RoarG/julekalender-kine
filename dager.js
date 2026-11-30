@@ -8,7 +8,7 @@
 //   melding: en hilsen fra deg (kan stå tom)
 
 window.DAGER = [
-  { bilde: "bilder/01.jpg", tekst: "", hint: "", melding: "" }, // 1. desember
+  { bilde: "bilder/01.jpg", tekst: "", hint: "Du plastrer knær og trøster tårer. Sjokoladen ligger der du alltid finner noe som hjelper.", melding: "Takk for at du er så omsorgsfull og kjærlig med barna våre" }, // 1. desember
   { bilde: "bilder/02.jpg", tekst: "", hint: "", melding: "" }, // 2.
   { bilde: "bilder/03.jpg", tekst: "", hint: "", melding: "" }, // 3.
   { bilde: "bilder/04.jpg", tekst: "", hint: "", melding: "" }, // 4.
