@@ -171,8 +171,8 @@
     var ferdig = t === 25, apnet = !ferdig && hent('apnet-' + t);
     var igjen = ferdig ? 0 : 24 - t;
     var html = '<header class="topp"><p class="overtittel">' + (ferdig ? 'God jul' : t + '. desember') + '</p>' +
-      '<h1><span class="navn">Kines</span> Adventskalender</h1><p class="undertittel">24 minner med påfølgende sjokolade</p>' +
-      '<p class="ingress">' + (ferdig ? 'Snora er full. God jul, Kine.' : 'Et nytt minne henger på snora hver dag. Bak hvert bilde ligger et hint om hvor dagens sjokolade er gjemt.') + '</p></header>';
+      '<h1><span class="navn">Kines</span> Adventskalender</h1><p class="undertittel">24 minner med påfølgende godteri</p>' +
+      '<p class="ingress">' + (ferdig ? 'Snora er full. God jul, Kine.' : 'Et nytt minne henger på snora hver dag. Bak hvert bilde ligger et hint om hvor dagens godteri er gjemt.') + '</p></header>';
     if (!ferdig) {
       var d = dager[t - 1] || {};
       html += '<button class="dagens ' + (apnet ? 'snudd' : 'glod') + '" data-dag="' + t + '" aria-label="' + (apnet ? 'Se dagens bilde igjen' : 'Snu dagens bilde') + '">' +
@@ -196,8 +196,8 @@
       var celler = document.querySelectorAll('.nedtelling b');
       for (var i = 0; i < 4; i++) if (celler[i]) celler[i].textContent = del[i];
     }
-    app.innerHTML = '<header class="topp"><p class="overtittel">Desember 2026</p><h1><span class="navn">Kines</span> Adventskalender</h1><p class="undertittel">24 minner med påfølgende sjokolade</p>' +
-      '<p class="ingress">Fra 1. desember henger det et nytt minne på snora hver dag, med et hint om hvor dagens sjokolade er gjemt.</p></header>' +
+    app.innerHTML = '<header class="topp"><p class="overtittel">Desember 2026</p><h1><span class="navn">Kines</span> Adventskalender</h1><p class="undertittel">24 minner med påfølgende godteri</p>' +
+      '<p class="ingress">Fra 1. desember henger det et nytt minne på snora hver dag, med et hint om hvor dagens godteri er gjemt.</p></header>' +
       '<section aria-label="Tid til kalenderen åpner"><h2 class="seksjon-tittel">Snora åpner om</h2>' +
       '<div class="nedtelling"><div><b>–</b><span>dager</span></div><div><b>–</b><span>timer</span></div><div><b>–</b><span>min</span></div><div><b>–</b><span>sek</span></div></div></section>' +
       snorer(1).replace(/class="bilde i-dag"[^>]*>/, 'class="bilde lukket">').replace('>Snora</h2>', '>Snora venter</h2>') +
@@ -218,7 +218,7 @@
       img.onload = function () { var m = stor.querySelector('.mangler'); if (m) m.replaceWith(img); };
       img.src = d.bilde;
     }
-    document.getElementById('hint').innerHTML = '<small>Dagens sjokolade</small><b>' + (esc(d.hint) || 'Roar gjemmer den akkurat nå. Prøv igjen litt senere.') + '</b>';
+    document.getElementById('hint').innerHTML = '<small>Dagens godteri</small><b>' + (esc(d.hint) || 'Roar gjemmer det akkurat nå. Prøv igjen litt senere.') + '</b>';
     document.getElementById('melding').innerHTML = d.melding ? esc(d.melding) + '<em>– Roar</em>' : '';
     // Start animasjonene på nytt
     ark.querySelectorAll('.stor, .hint, .melding').forEach(function (el) { el.style.animation = 'none'; el.offsetHeight; el.style.animation = ''; });

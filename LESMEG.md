@@ -2,7 +2,7 @@
 
 ## Slik fyller du den
 1. Legg bildene i mappen `bilder` med navnene 01.jpg til 24.jpg.
-2. Åpne `dager.js` og fyll inn bildetekst, sjokoladehint og en melding for hver dag. Det holder å fylle ut noen få dager om gangen.
+2. Åpne `dager.js` og fyll inn bildetekst, godterihint og en melding for hver dag. Det holder å fylle ut noen få dager om gangen.
 3. Åpne `index.html` i nettleseren for å se resultatet. Legg `?dag=6` bak adressen for å se hvordan 6. desember ser ut, og `?dag=0` for å se nedtellingen.
 
 ## Slik fungerer den
