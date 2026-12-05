@@ -13,9 +13,9 @@ window.DAGER = [
   { bilde: "bilder/03.jpg", tekst: "Heiagjeng", hint: "Takk for at du alltid heier, på hver konsert og i hvert 17. mai-tog. Godteriet venter der bunaden henger og gleder seg til mai.", melding: "" }, // 3.
   { bilde: "bilder/04.jpg", tekst: "Eventyrlyst", hint: "Takk for at du tar dem med ut og lar dem finne skatter i skogen. Dagens skatt ligger klar til neste tur.", melding: "" }, // 4.
   { bilde: "bilder/05.jpg", tekst: "Hjertet i familien", hint: "Takk for at du samler oss alle sammen. Godteriet gjemmer seg bak et av de små ansiktene på veggen.", melding: "" }, // 5.
-  { bilde: "bilder/06.jpg", tekst: "", hint: "", melding: "" }, // 6.
-  { bilde: "bilder/07.jpg", tekst: "", hint: "", melding: "" }, // 7.
-  { bilde: "bilder/08.jpg", tekst: "", hint: "", melding: "" }, // 8.
+  { bilde: "bilder/06.jpg", tekst: "Tøysekopp", hint: "Takk for at du tøyser og har det moro med oss. Godteriet er hos den som alltid rekker tunge tilbake når du gjør det.", melding: "" }, // 6.
+  { bilde: "bilder/07.jpg", tekst: "Nysgjerrig", hint: "Takk for at du er nysgjerrig på verden og lærer dem å se de små tingene. Godteriet venter hos noe som alltid følger deg på oppdagelsesferd, ett skritt om gangen.", melding: "" }, // 7.
+  { bilde: "bilder/08.jpg", tekst: "Løvemamma", hint: "Takk for at du har et så sterkt morsinstinkt og alltid passer på dem. Godteriet ligger der omsorgen får lokk på hver morgen.", melding: "" }, // 8.
   { bilde: "bilder/09.jpg", tekst: "", hint: "", melding: "" }, // 9.
   { bilde: "bilder/10.jpg", tekst: "", hint: "", melding: "" }, // 10.
   { bilde: "bilder/11.jpg", tekst: "", hint: "", melding: "" }, // 11.
