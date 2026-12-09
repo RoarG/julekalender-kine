@@ -17,7 +17,7 @@ window.DAGER = [
   { bilde: "bilder/07.jpg", tekst: "Nysgjerrig", hint: "Takk for at du er nysgjerrig på verden og lærer dem å se de små tingene. Godteriet venter hos noe som alltid følger deg på oppdagelsesferd, ett skritt om gangen.", melding: "" }, // 7.
   { bilde: "bilder/08.jpg", tekst: "Løvemamma", hint: "Takk for at du har et så sterkt morsinstinkt og alltid passer på dem. Godteriet ligger der omsorgen får lokk på hver morgen.", melding: "" }, // 8.
   { bilde: "bilder/09.jpg", tekst: "Leser på kvelden", hint: "Takk for at du leser for dem på kvelden, kapittel etter kapittel. Godteriet har lagt seg mellom bladene i noe som aldri trenger strøm, rett ved der telefonen din får nattmat.", melding: "" }, // 9.
-  { bilde: "bilder/10.jpg", tekst: "", hint: "", melding: "" }, // 10.
+  { bilde: "bilder/10.jpg", tekst: "Allsidig", hint: "Takk for at du kan litt av alt, fra pepperkakehus til planlegging av hele familien. Godteriet ligger hos stjerner, hjerter og griser som bare får komme ut én gang i året.", melding: "" }, // 10.
   { bilde: "bilder/11.jpg", tekst: "", hint: "", melding: "" }, // 11.
   { bilde: "bilder/12.jpg", tekst: "", hint: "", melding: "" }, // 12.
   { bilde: "bilder/13.jpg", tekst: "", hint: "", melding: "" }, // 13.
