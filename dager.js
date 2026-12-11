@@ -18,9 +18,9 @@ window.DAGER = [
   { bilde: "bilder/08.jpg", tekst: "Løvemamma", hint: "Takk for at du har et så sterkt morsinstinkt og alltid passer på dem. Godteriet ligger der omsorgen får lokk på hver morgen.", melding: "" }, // 8.
   { bilde: "bilder/09.jpg", tekst: "Leser på kvelden", hint: "Takk for at du leser for dem på kvelden, kapittel etter kapittel. Godteriet har lagt seg mellom bladene i noe som aldri trenger strøm, rett ved der telefonen din får nattmat.", melding: "" }, // 9.
   { bilde: "bilder/10.jpg", tekst: "Allsidig", hint: "Takk for at du kan litt av alt, fra pepperkakehus til planlegging av hele familien. Godteriet ligger hos stjerner, hjerter og griser som bare får komme ut én gang i året.", melding: "" }, // 10.
-  { bilde: "bilder/11.jpg", tekst: "", hint: "", melding: "" }, // 11.
-  { bilde: "bilder/12.jpg", tekst: "", hint: "", melding: "" }, // 12.
-  { bilde: "bilder/13.jpg", tekst: "", hint: "", melding: "" }, // 13.
+  { bilde: "bilder/11.jpg", tekst: "Med på leken", hint: "Takk for at du aldri er for voksen til å prøve den dummeste hjelmen. Godteriet har krøpet inn i noe som holder tankene dine varme.", melding: "" }, // 11.
+  { bilde: "bilder/12.jpg", tekst: "Stiller alltid opp", hint: "Takk for at du holder dem oppe til de står selv, på isen og ellers. Godteriet venter hos noe som har tunge, men aldri sier et ord.", melding: "" }, // 12.
+  { bilde: "bilder/13.jpg", tekst: "Husker alt", hint: "Takk for at du husker hver bursdag og fikser det som trengs før noen andre har tenkt tanken. Godteriet ligger hos noe som alltid blir revet i stykker, og som alltid gjør noen glad.", melding: "" }, // 13.
   { bilde: "bilder/14.jpg", tekst: "", hint: "", melding: "" }, // 14.
   { bilde: "bilder/15.jpg", tekst: "", hint: "", melding: "" }, // 15.
   { bilde: "bilder/16.jpg", tekst: "", hint: "", melding: "" }, // 16.
