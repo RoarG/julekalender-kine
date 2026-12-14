@@ -22,7 +22,7 @@ window.DAGER = [
   { bilde: "bilder/12.jpg", tekst: "Stiller alltid opp", hint: "Takk for at du holder dem oppe til de står selv, på isen og ellers. Godteriet venter hos noe som har tunge, men aldri sier et ord.", melding: "" }, // 12.
   { bilde: "bilder/13.jpg", tekst: "Husker alt", hint: "Takk for at du husker hver bursdag og fikser det som trengs før noen andre har tenkt tanken. Godteriet ligger hos noe som alltid blir revet i stykker, og som alltid gjør noen glad.", melding: "" }, // 13.
   { bilde: "bilder/14.jpg", tekst: "Frisk luft", hint: "Takk for at du får oss ut av huset og gjør oss sunnere og friskere. Godteriet har sneket seg inn blant fem om dagen, og håper ingen teller.", melding: "" }, // 14.
-  { bilde: "bilder/15.jpg", tekst: "", hint: "", melding: "" }, // 15.
+  { bilde: "bilder/15.jpg", tekst: "Modig", hint: "Takk for at du kaster deg ut i det, og tar dem med deg. Godteriet har funnet det eneste stedet i huset der det regner innendørs.", melding: "" }, // 15.
   { bilde: "bilder/16.jpg", tekst: "", hint: "", melding: "" }, // 16.
   { bilde: "bilder/17.jpg", tekst: "", hint: "", melding: "" }, // 17.
   { bilde: "bilder/18.jpg", tekst: "", hint: "", melding: "" }, // 18.
