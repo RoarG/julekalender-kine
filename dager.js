@@ -24,7 +24,7 @@ window.DAGER = [
   { bilde: "bilder/14.jpg", tekst: "Frisk luft", hint: "Takk for at du får oss ut av huset og gjør oss sunnere og friskere. Godteriet har sneket seg inn blant fem om dagen, og håper ingen teller.", melding: "" }, // 14.
   { bilde: "bilder/15.jpg", tekst: "Modig", hint: "Takk for at du kaster deg ut i det, og tar dem med deg. Godteriet har funnet det eneste stedet i huset der det regner innendørs.", melding: "" }, // 15.
   { bilde: "bilder/16.jpg", tekst: "Kosesjef", hint: "Takk for at du minner oss på å kose oss, også midt i en travel hverdag. Godteriet har sneket seg inn der det alltid er vinter, rett ved siden av sommerens beste kos.", melding: "" }, // 16.
-  { bilde: "bilder/17.jpg", tekst: "", hint: "", melding: "" }, // 17.
+  { bilde: "bilder/17.jpg", tekst: "Tålmodig", hint: "Takk for at du viser barna tålmodighet, også der jeg ikke har den selv. Godteriet venter i et rom som er oppkalt etter noe du har på hendene, men som aldri har sett et par.", melding: "" }, // 17.
   { bilde: "bilder/18.jpg", tekst: "", hint: "", melding: "" }, // 18.
   { bilde: "bilder/19.jpg", tekst: "", hint: "", melding: "" }, // 19.
   { bilde: "bilder/20.jpg", tekst: "", hint: "", melding: "" }, // 20.
