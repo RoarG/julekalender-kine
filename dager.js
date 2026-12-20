@@ -28,7 +28,7 @@ window.DAGER = [
   { bilde: "bilder/18.jpg", tekst: "Leser for dem", hint: "Takk for at du leser for dem på kvelden og lar historiene bli deres. Godteriet står i rekke og rad med eventyr som venter på å bli lest høyt.", melding: "" }, // 18.
   { bilde: "bilder/19.jpg", tekst: "Skinner", hint: "Takk for at du får huset, barna og deg selv til å skinne. Godteriet har gjemt seg blant pensler som aldri har malt et bilde.", melding: "" }, // 19.
   { bilde: "bilder/20.jpg", tekst: "Alt for barna", hint: "Takk for at du alltid setter barna først, og for at ingenting er for stort eller for smått når det gjelder dem. Godteriet venter der gresset, gjørma og syltetøyet forsvinner, runde etter runde.", melding: "" }, // 20.
-  { bilde: "bilder/21.jpg", tekst: "", hint: "", melding: "" }, // 21.
+  { bilde: "bilder/21.jpg", tekst: "Tar ansvar", hint: "Takk for at du tar ansvar, også for alt det ingen andre ser. Godteriet henger der det som låser opp hele huset hviler om natta.", melding: "" }, // 21.
   { bilde: "bilder/22.jpg", tekst: "", hint: "", melding: "" }, // 22.
   { bilde: "bilder/23.jpg", tekst: "", hint: "", melding: "" }, // 23.
   { bilde: "bilder/24.jpg", tekst: "", hint: "", melding: "" }  // 24. desember
