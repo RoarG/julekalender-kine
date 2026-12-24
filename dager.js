@@ -31,5 +31,5 @@ window.DAGER = [
   { bilde: "bilder/21.jpg", tekst: "Tar ansvar", hint: "Takk for at du tar ansvar, også for alt det ingen andre ser. Godteriet henger der det som låser opp hele huset hviler om natta.", melding: "" }, // 21.
   { bilde: "bilder/22.jpg", tekst: "Lyset i mørketida", hint: "Takk for at du tenner lys og gjør huset til et hjem, også de mørkeste dagene. Godteriet har lagt seg hos noen som bare jobber når det er mørkt, og som blir mindre for hver kveld.", melding: "" }, // 22.
   { bilde: "bilder/23.jpg", tekst: "Reiseleder", hint: "Takk for alle turene og reisene vi har hatt sammen, og for at du gjør dem til eventyr. Godteriet har pakket seg ned i noe som blir med på alle reisene, men står og venter resten av året.", melding: "" }, // 23.
-  { bilde: "bilder/24.jpg", tekst: "", hint: "", melding: "" }  // 24. desember
+  { bilde: "bilder/24.jpg", tekst: "Dronningen min", hint: "Disse 24 dagene har fått meg til å tenke på hvor mye jeg er takknemlig for med deg, Kine. Selv om du ikke alltid merker det i hverdagen, er jeg så glad for at du er akkurat den du er. I dag ligger godteriet der du hver morgen bestemmer hvem du skal være i dag.", melding: "" }  // 24. desember
 ];
